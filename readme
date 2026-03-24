@@ -1,2 +1,60 @@
-C
-C Programming
+# C Practical Files using Git & GitHub
+
+## About
+This repository contains C programming lab practical files managed using Git and uploaded to GitHub.  
+The purpose of this project is to understand version control, repository management, and basic Git commands using Git Bash or Command Prompt.
+
+## Aim
+To learn how to upload, organize, and manage C programming lab practical files using Git and GitHub.
+
+## Concepts Used
+- Version Control System: Git
+- Online Repository Platform: GitHub
+- Git Commands:
+  - git init
+  - git add
+  - git commit
+  - git push
+  - git clone
+- Command Line Tools:
+  - Git Bash
+  - Command Prompt (CMD)
+- Repository management and file tracking
+
+## Procedure
+1. Navigate to your C practical folder:
+   cd path/to/your/C_Lab_Practicals
+
+2. Initialize Git repository:
+   git init
+
+3. Add all files to staging area:
+   git add .
+
+4. Commit files:
+   git commit -m "Added C programming lab practicals"
+
+5. Connect to GitHub repository:
+   git remote add origin https://github.com/your-username/repository-name.git
+
+6. Push files to GitHub:
+   git branch -M main  
+   git push -u origin main
+
+## Files Included
+- Multiple C practical programs
+- Organized lab files for academic use
+
+## Output
+All C practical files are successfully uploaded and maintained on GitHub with version control.
+
+## Notes
+- Make sure Git is installed before running commands
+- Replace repository link with your actual GitHub repo
+- Follow proper file naming for practicals
+
+## Author
+Bhavya Bansal
+
+## License
+This project is for educational purposes only
